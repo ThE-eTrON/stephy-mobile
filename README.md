@@ -8,9 +8,9 @@ A responsive single-page website for **Stephy Mobile** — smartphones, accessor
 - `script.js` — product list, filters, repair-booking form
 
 ## Customise
-- **Address / phone:** replace the `[...]` placeholders in the Contact section of `index.html`.
+- **Address / phone:** in the Contact section of `index.html`.
 - **Phones & prices:** edit the `products` array at the top of `script.js`.
-- **Map:** replace the map placeholder with a Google Maps embed `<iframe>`.
+- **Map:** Google Maps embed in the Contact section of `index.html`.
 - **Repair form:** currently front-end only; hook it up to WhatsApp, email or a form service to receive bookings.
 
 ## Run locally
