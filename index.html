@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephy Mobile — Phones, Accessories & Repairs</title>
+  <meta name="description" content="Stephy Mobile: new and refurbished smartphones, accessories and fast, reliable phone repairs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container nav">
+      <a href="#top" class="logo">
+        <span class="logo-mark">S</span>
+        <span>Stephy <strong>Mobile</strong></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#phones">Phones</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#repairs">Repairs</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-cta">Visit Store</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">📱 Your neighbourhood mobile store</span>
+        <h1>Latest phones.<br /><span class="gradient">Honest prices.</span><br />Expert repairs.</h1>
+        <p>From flagship smartphones to budget-friendly picks, genuine accessories and same-day repairs — Stephy Mobile has everything your phone needs.</p>
+        <div class="hero-actions">
+          <a href="#phones" class="btn btn-primary">Shop Phones</a>
+          <a href="#repairs" class="btn btn-outline">Book a Repair</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>100%</strong><span>Genuine products</span></div>
+          <div><strong>Same day</strong><span>Most repairs</span></div>
+          <div><strong>EMI</strong><span>Options available</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="phone phone-back"></div>
+        <div class="phone phone-front">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <span class="screen-time">10:24</span>
+            <span class="screen-brand">Stephy<br />Mobile</span>
+          </div>
+        </div>
+        <div class="float-card fc-1">⚡ Fast charging</div>
+        <div class="float-card fc-2">🛡️ Warranty included</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section class="brands">
+    <div class="container brand-row">
+      <span>Apple</span><span>Samsung</span><span>OnePlus</span><span>Xiaomi</span><span>Vivo</span><span>Oppo</span><span>Realme</span><span>Google</span>
+    </div>
+  </section>
+
+  <!-- Phones -->
+  <section class="section" id="phones">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured Phones</h2>
+        <p>Hand-picked smartphones for every budget.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="flagship">Flagship</button>
+        <button class="chip" data-filter="mid">Mid-range</button>
+        <button class="chip" data-filter="budget">Budget</button>
+      </div>
+      <div class="grid products" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- Accessories -->
+  <section class="section alt" id="accessories">
+    <div class="container">
+      <div class="section-head">
+        <h2>Accessories</h2>
+        <p>Protect, power and personalise your phone.</p>
+      </div>
+      <div class="grid cats">
+        <div class="cat"><div class="cat-icon">🔌</div><h3>Chargers & Cables</h3><p>Fast chargers, Type-C & Lightning cables.</p></div>
+        <div class="cat"><div class="cat-icon">🎧</div><h3>Audio</h3><p>Earbuds, neckbands and Bluetooth speakers.</p></div>
+        <div class="cat"><div class="cat-icon">🛡️</div><h3>Cases & Glass</h3><p>Back covers and tempered glass, fitted in store.</p></div>
+        <div class="cat"><div class="cat-icon">🔋</div><h3>Power Banks</h3><p>Portable power from 10,000 to 20,000 mAh.</p></div>
+        <div class="cat"><div class="cat-icon">⌚</div><h3>Smartwatches</h3><p>Fitness bands and smartwatches.</p></div>
+        <div class="cat"><div class="cat-icon">💾</div><h3>Memory</h3><p>Memory cards, pen drives and OTG adapters.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Repairs -->
+  <section class="section" id="repairs">
+    <div class="container repair-grid">
+      <div>
+        <div class="section-head left">
+          <h2>Phone Repairs</h2>
+          <p>Skilled technicians, quality parts and transparent pricing — most repairs done while you wait.</p>
+        </div>
+        <ul class="repair-list">
+          <li><span>📱</span> Screen & display replacement</li>
+          <li><span>🔋</span> Battery replacement</li>
+          <li><span>🔌</span> Charging port repair</li>
+          <li><span>💧</span> Water damage treatment</li>
+          <li><span>🔊</span> Speaker & mic repair</li>
+          <li><span>⚙️</span> Software, unlocking & data transfer</li>
+        </ul>
+      </div>
+      <form class="card form" id="repairForm">
+        <h3>Book a Repair</h3>
+        <label>Your name<input type="text" name="name" required placeholder="Full name" /></label>
+        <label>Phone number<input type="tel" name="phone" required placeholder="Your contact number" /></label>
+        <label>Phone model<input type="text" name="model" required placeholder="e.g. iPhone 13, Galaxy S23" /></label>
+        <label>Issue
+          <select name="issue">
+            <option>Screen damage</option>
+            <option>Battery problem</option>
+            <option>Charging issue</option>
+            <option>Water damage</option>
+            <option>Software issue</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary full">Request Booking</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section alt" id="why">
+    <div class="container">
+      <div class="section-head">
+        <h2>Why Stephy Mobile?</h2>
+      </div>
+      <div class="grid why">
+        <div class="why-item"><h3>✅ Genuine Products</h3><p>Every phone and accessory is sourced from authorised distributors, with full brand warranty.</p></div>
+        <div class="why-item"><h3>💰 Best Prices</h3><p>Competitive pricing, exchange offers and easy EMI options on most phones.</p></div>
+        <div class="why-item"><h3>🔧 Expert Service</h3><p>Experienced technicians and honest advice — we only fix what needs fixing.</p></div>
+        <div class="why-item"><h3>🤝 After-sales Support</h3><p>Help with setup, data transfer and warranty claims, long after you buy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <div class="section-head left">
+          <h2>Visit Our Store</h2>
+          <p>Drop by, call us, or message us on WhatsApp.</p>
+        </div>
+        <ul class="contact-list">
+          <li><span>📍</span><div><strong>Address</strong><p>[Shop address — update in index.html]</p></div></li>
+          <li><span>📞</span><div><strong>Phone</strong><p>[Phone number — update in index.html]</p></div></li>
+          <li><span>🕘</span><div><strong>Hours</strong><p>Mon – Sun: 10:00 AM – 9:00 PM</p></div></li>
+        </ul>
+      </div>
+      <div class="card map-card">
+        <div class="map-placeholder">
+          <span>🗺️</span>
+          <p>Add a Google Maps embed of your store here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <a href="#top" class="logo"><span class="logo-mark">S</span><span>Stephy <strong>Mobile</strong></span></a>
+      <p>© <span id="year"></span> Stephy Mobile. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
